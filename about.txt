@@ -1,0 +1,11 @@
+About Us
+Based in California GaryRBurke Consulting has been around for 5 years.
+Our business is advising on the development of robust complex electronics for Aerospace applications.
+Company founder Dr. Gary R Burke had been with Jet Propulsion Laboratory (JPL) for 20 years , 
+at Fairchild Semiconductor for 7 years  
+at Polytechnic of Central London (University of Westminster) for 7 years, 
+and at  several startup companies including Floating Point Systems , 
+Silicon connections and ChOPP computer.
+He has been a consultant for Cray computer and UCLA.
+Gary has condiderable experience in ASIC and FPGA design.
+Currently Gary is teaching at Ventura college and consulting at JPL 

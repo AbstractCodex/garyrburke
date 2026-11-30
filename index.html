@@ -1,75 +1,64 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<title>Gary R Burke Consulting</title>
-	<link rel="stylesheet" href="styles.css" type="text/css">
+	<meta name="description" content="Robust, reliable ASIC and FPGA design consulting for aerospace and other demanding environments.">
+	<link rel="icon" href="gb_logo.png">
+	<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-	<div id="div_page">
-	
-		<div class="style_top_header">
-			<table class="style_table_clear" style="width:100%;">
-				<tr>
-					<td>
-						<img border=0 src="gb_logo.png" alt="GRB">
-					</td>
-					<td style="text-align:right;">
-						<span class="style_top_menu_item_selected">Home</span>
-						<span class="style_top_menu_item" onclick="document.location='services.html';">Services</span>
-						<span class="style_top_menu_item" onclick="document.location='products.html';">LED Lights</span>
-						<span class="style_top_menu_item" onclick="document.location='about_us.html';">About Us</span>
-					</td>
-				</tr>
-			</table>
+	<header class="site-header">
+		<div class="wrap">
+			<a class="brand" href="index.html">
+				<img src="gb_logo.png" alt="">
+				<span>Gary R Burke<small>Consulting</small></span>
+			</a>
+			<nav class="nav">
+				<a href="index.html" aria-current="page">Home</a>
+				<a href="services.html">Services</a>
+				<a href="about_us.html">About Us</a>
+			</nav>
 		</div>
-		
-		<div style="border-top: 2px solid #ddd;">
-			<img src="mars1.jpg" />
-		</div>	
-		
-		<div style="padding-top:10px;">
-		
-			<table class="style_table_clear" style="width:100%;">
-				<tr>
-					<td class="style_col1">
-						<div class="style_title">Welcome</div>
-						
-						We specialize in robust and reliable ASIC and FPGA design for demanding environments such as outer space.
-						<br><br><br>
-						
-						<div class="style_title" style="padding-bottom:2px;">Services</div>
-						<ul>
-							<li>ASIC and FPGA Design consulting</li>				
-							<li>Training classes using Verilog for ASIC and FPGA design applications</li>
-						</ul>
-						
-						<br>
-						
-						<div class="style_title" style="padding-bottom:2px;">Products</div>
-						<ul>
-							<li><a href="products.html">Ultra-high powered flashlights</a></li>
-						</ul>
-					</td>
+	</header>
 
-					<td style="width:12px; vertical-align:top;background:#000;">
-					</td>
-					
-					<td class="style_col2">
-						
-						<div class="style_title">Contact Information</div>
-						<div class="style_name">Dr.Gary R Burke</div>
-						<div>gary@garyrburke.com</div>
-						<div>gary_r_burke@ieee.org</div>
-						
-						<br><br>
-						
-						<div class="style_title">Certification</div>
-						<div style="text-align:center;"><img src="logo20122013_sm.png" /></div>
-					</td>
-				</tr>
-			</table>
-
-		</div>
+	<div class="hero">
+		<img src="mars1.jpg" alt="Gary R Burke Consulting — Mars rover on the Martian surface">
 	</div>
+
+	<div class="wrap content">
+		<main>
+			<h2>Welcome</h2>
+			<p class="lead">We specialize in robust and reliable ASIC and FPGA design for demanding environments such as outer space.</p>
+			<p>With decades of experience designing complex electronics for aerospace applications, including 20 years at NASA's Jet Propulsion Laboratory, we help teams get their designs right the first time.</p>
+
+			<h2>Services</h2>
+			<ul class="checklist">
+				<li>ASIC and FPGA design consulting</li>
+				<li>Design, architecture and failure-analysis reviews</li>
+				<li>Training classes using Verilog for ASIC and FPGA design applications</li>
+			</ul>
+			<a class="button" href="services.html">View all services</a>
+		</main>
+
+		<aside>
+			<div class="card">
+				<h2>Contact</h2>
+				<div class="name">Dr. Gary R Burke</div>
+				<div class="contact">
+					<a href="mailto:gary@garyrburke.com">gary@garyrburke.com</a>
+					<a href="mailto:gary_r_burke@ieee.org">gary_r_burke@ieee.org</a>
+				</div>
+			</div>
+		</aside>
+	</div>
+
+	<footer class="site-footer">
+		<div class="wrap">
+			<span>&copy; Gary R Burke Consulting &middot; California</span>
+			<a href="mailto:gary@garyrburke.com">gary@garyrburke.com</a>
+		</div>
+	</footer>
 </body>
 </html>

@@ -1,60 +1,67 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-	<title>Gary R Burke Consulting</title>
-	<link rel="stylesheet" href="styles.css" type="text/css">
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>About Us — Gary R Burke Consulting</title>
+	<meta name="description" content="Dr. Gary R Burke: 20 years at JPL, ASIC and FPGA design for aerospace applications.">
+	<link rel="icon" href="gb_logo.png">
+	<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-	<div id="div_page">
-	
-		<div class="style_top_header">
-			<table class="style_table_clear" style="width:100%;">
-				<tr>
-					<td>
-						<img border=0 src="gb_logo.png" alt="GRB">
-					</td>
-					<td style="text-align:right;">
-						<span class="style_top_menu_item" onclick="document.location='index.html';">Home</span>
-						<span class="style_top_menu_item" onclick="document.location='services.html';">Services</span>
-						<span class="style_top_menu_item" onclick="document.location='products.html';">LED Lights</span>
-						<span class="style_top_menu_item_selected">About Us</span>
-					</td>
-				</tr>
-			</table>
+	<header class="site-header">
+		<div class="wrap">
+			<a class="brand" href="index.html">
+				<img src="gb_logo.png" alt="">
+				<span>Gary R Burke<small>Consulting</small></span>
+			</a>
+			<nav class="nav">
+				<a href="index.html">Home</a>
+				<a href="services.html">Services</a>
+				<a href="about_us.html" aria-current="page">About Us</a>
+			</nav>
 		</div>
-		
-		<div style="border-top: 2px solid #ddd; background: url('mars1.jpg'); padding-bottom:149px;margin-bottom:3px;"></div>	
-		
-		<div style="padding-top:10px;">
-		
-			<table class="style_table_clear" style="width:100%;">
-				<tr>
-					<td class="style_col1">
-						<div class="style_title">About Us</div>
-						
-						Company founder Dr. Gary R Burke has been with Jet Propulsion Laboratory for 20 years , at Fairchild Semiconductor for 7 years and at Polytechnic of central London (University of Westminster) for 7 years, as well as several startup companies. Gary has a wealth of experience in ASIC and FPGA design.
+	</header>
 
-					</td>
-
-					<td style="width:12px; vertical-align:top;background:#000;">
-					</td>
-					
-					<td class="style_col2">
-						
-						<div class="style_title">Contact Information</div>
-						<div class="style_name">Dr.Gary R Burke</div>
-						<div>gary@garyrburke.com</div>
-						<div>gary_r_burke@ieee.org</div>
-						
-						<br><br>
-						
-						<div class="style_title">Certification</div>
-						<div style="text-align:center;"><img src="logo20122013_sm.png" /></div>
-					</td>
-				</tr>
-			</table>
-
-		</div>
+	<div class="banner">
+		<div class="wrap"><h1>About Us</h1></div>
 	</div>
+
+	<div class="wrap content">
+		<main>
+			<p class="lead">Based in California, Gary R Burke Consulting advises on the development of robust, complex electronics for aerospace applications.</p>
+
+			<h2>Dr. Gary R Burke</h2>
+			<p>Company founder Dr. Gary R Burke has considerable experience in ASIC and FPGA design, built over a career spanning research labs, industry and academia.</p>
+
+			<ul class="timeline">
+				<li><strong>Jet Propulsion Laboratory (JPL)</strong><span>20 years</span></li>
+				<li><strong>Fairchild Semiconductor</strong><span>7 years</span></li>
+				<li><strong>Polytechnic of Central London (University of Westminster)</strong><span>7 years</span></li>
+				<li><strong>Startups</strong><span>Including Floating Point Systems, Silicon Connections and ChOPP Computer</span></li>
+				<li><strong>Consulting</strong><span>JPL, Cray Computer and UCLA</span></li>
+			</ul>
+
+			<p>Gary also teaches at Ventura College.</p>
+		</main>
+
+		<aside>
+			<div class="card">
+				<h2>Contact</h2>
+				<div class="name">Dr. Gary R Burke</div>
+				<div class="contact">
+					<a href="mailto:gary@garyrburke.com">gary@garyrburke.com</a>
+					<a href="mailto:gary_r_burke@ieee.org">gary_r_burke@ieee.org</a>
+				</div>
+			</div>
+		</aside>
+	</div>
+
+	<footer class="site-footer">
+		<div class="wrap">
+			<span>&copy; Gary R Burke Consulting &middot; California</span>
+			<a href="mailto:gary@garyrburke.com">gary@garyrburke.com</a>
+		</div>
+	</footer>
 </body>
 </html>

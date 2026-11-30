@@ -1,113 +1,85 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-	<title>Gary R Burke Consulting</title>
-	<link rel="stylesheet" href="styles.css" type="text/css">
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Services — Gary R Burke Consulting</title>
+	<meta name="description" content="ASIC and FPGA design reviews, failure analysis, architecture review, HDL design and training.">
+	<link rel="icon" href="gb_logo.png">
+	<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-	<div id="div_page">
-	
-		<div class="style_top_header">
-			<table class="style_table_clear" style="width:100%;">
-				<tr>
-					<td>
-						<img border=0 src="gb_logo.png" alt="GRB">
-					</td>
-					<td style="text-align:right;">
-						<span class="style_top_menu_item" onclick="document.location='index.html';">Home</span>
-						<span class="style_top_menu_item_selected">Services</span>
-						<span class="style_top_menu_item" onclick="document.location='products.html';">LED Lights</span>
-						<span class="style_top_menu_item" onclick="document.location='about_us.html';">About Us</span>
-					</td>
-				</tr>
-			</table>
+	<header class="site-header">
+		<div class="wrap">
+			<a class="brand" href="index.html">
+				<img src="gb_logo.png" alt="">
+				<span>Gary R Burke<small>Consulting</small></span>
+			</a>
+			<nav class="nav">
+				<a href="index.html">Home</a>
+				<a href="services.html" aria-current="page">Services</a>
+				<a href="about_us.html">About Us</a>
+			</nav>
 		</div>
-		
-		<div style="border-top: 2px solid #ddd; background: url('mars1.jpg'); padding-bottom:149px;margin-bottom:3px;"></div>	
-		
-		<div style="padding-top:10px;">
-		
-			<table class="style_table_clear" style="width:100%;">
-				<tr>
-					<td class="style_col1">
-						<div class="style_title">Services</div>
-						
-						<table style="margin:6px 0 0 10px;" cellpadding=15 cellspacing=0>
-							<tr BGCOLOR="#999999">
-								<td style="width:220px; vertical-align:top; font-size: 15px;">
-									Design Reviews
-								</td>
-								<td style="vertical-align:top;">
-									We will review your designs and give a list of possible problems which need to be addressed.
-								</td>
-							</tr>
-							<tr  BGCOLOR="#959595">
-								<td style="vertical-align:top; font-size: 15px;">
-									Design Failure Analysis
-								</td>
-								<td style="vertical-align:top;">
-									Look at completed test results and determine what part of the design needs to be fixed.
-								</td>
-							</tr>
-							<tr  BGCOLOR="#919191">
-								<td style="vertical-align:top; font-size: 15px;">
-									Architecture Review
-								</td>
-								<td style="vertical-align:top;">
-									Examine Requirements and determine the optimum implementation and test approach
-								</td>
-							</tr>
-							<tr BGCOLOR="#8D8D8D">
-								<td style="vertical-align:top; font-size: 15px;">
-									Complete design
-								</td>
-								<td style="vertical-align:top;">
-									Take a partially completed HDL design , finish it and simulate it.
-								</td>
-							</tr>
-							<tr BGCOLOR="#898989">
-								<td style="vertical-align:top; font-size: 15px;">
-									HDL Design
-								</td>
-								<td style="vertical-align:top;">
-									From requirements, generate complete HDL design and simulate.
-								</td>
-							</tr>
-							<tr BGCOLOR="#858585">
-								<td style="vertical-align:top; font-size: 15px;">
-									Training
-								</td>
-								<td style="vertical-align:top;">
-									Will setup a training class for your company in ASIC and/or FPGA design.
-								</td>
-							</tr>
-							<tr BGCOLOR="#818181">
-								<td colspan=2 style="vertical-align:top; font-size: 15px;">
-									General ASIC/FPGA advice
-								</td>
-							</tr>
-						</table>	
-					</td>
+	</header>
 
-					<td style="width:12px; vertical-align:top;background:#000;">
-					</td>
-					
-					<td class="style_col2">
-						
-						<div class="style_title">Contact Information</div>
-						<div class="style_name">Dr.Gary R Burke</div>
-						<div>gary@garyrburke.com</div>
-						<div>gary_r_burke@ieee.org</div>
-						
-						<br><br>
-						
-						<div class="style_title">Certification</div>
-						<div style="text-align:center;"><img src="logo20122013_sm.png" /></div>
-					</td>
-				</tr>
-			</table>
-
-		</div>
+	<div class="banner">
+		<div class="wrap"><h1>Services</h1></div>
 	</div>
+
+	<div class="wrap content">
+		<main>
+			<p class="lead">Expert help at any stage of an ASIC or FPGA project, from requirements through to test.</p>
+
+			<div class="services">
+				<div class="card">
+					<h3>Design Reviews</h3>
+					<p>We review your designs and provide a list of potential problems that need to be addressed.</p>
+				</div>
+				<div class="card">
+					<h3>Design Failure Analysis</h3>
+					<p>We look at completed test results and determine which part of the design needs to be fixed.</p>
+				</div>
+				<div class="card">
+					<h3>Architecture Review</h3>
+					<p>We examine your requirements and determine the optimum implementation and test approach.</p>
+				</div>
+				<div class="card">
+					<h3>Design Completion</h3>
+					<p>We take a partially completed HDL design, finish it and simulate it.</p>
+				</div>
+				<div class="card">
+					<h3>HDL Design</h3>
+					<p>Starting from your requirements, we generate a complete HDL design and simulate it.</p>
+				</div>
+				<div class="card">
+					<h3>Training</h3>
+					<p>We set up training classes for your company in ASIC and/or FPGA design using Verilog.</p>
+				</div>
+				<div class="card">
+					<h3>General Advice</h3>
+					<p>General ASIC and FPGA guidance whenever you need an experienced second opinion.</p>
+				</div>
+			</div>
+		</main>
+
+		<aside>
+			<div class="card">
+				<h2>Contact</h2>
+				<div class="name">Dr. Gary R Burke</div>
+				<div class="contact">
+					<a href="mailto:gary@garyrburke.com">gary@garyrburke.com</a>
+					<a href="mailto:gary_r_burke@ieee.org">gary_r_burke@ieee.org</a>
+				</div>
+			</div>
+		</aside>
+	</div>
+
+	<footer class="site-footer">
+		<div class="wrap">
+			<span>&copy; Gary R Burke Consulting &middot; California</span>
+			<a href="mailto:gary@garyrburke.com">gary@garyrburke.com</a>
+		</div>
+	</footer>
 </body>
 </html>
